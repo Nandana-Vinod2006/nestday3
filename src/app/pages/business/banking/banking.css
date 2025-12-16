@@ -1,0 +1,10 @@
+.banking-main{
+    background-color: black;
+    color: white;
+}
+.hero-title{
+    font-size: 55px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.75);
+    text-align: center;
+}
